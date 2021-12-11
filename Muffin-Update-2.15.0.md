@@ -17,7 +17,7 @@ New Command:
 > - `/anilist anime`: This command shows sources, episodes, tags, genres, description, characters & ratings of the provided anime.
 > - `/anilist manga`: This command shows tags, genres, description, characters & ratings of the provided manga. 
 
-> - `We will be adding `character & studio` anilist command very very soon. 
+> -`We will be adding `character & studio` anilist command very very soon. 
 
 > Note: If you find any bugs or have any suggestions, feel free to use `/bot bug-report` or `/bot suggestion` 
 > 
